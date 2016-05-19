@@ -73,4 +73,18 @@ Insérer des données dans notre table crée :
 
 
 
+### Maintenance : 
 
+Arrêter le container : 
+
+> docker stop mysqlserver
+
+Fonctione avec le --name du container
+
+Supprimer le container arrêté : 
+
+> docker rm mysqlserver
+
+Accèder au container en mode console : 
+
+> docker exec -it mysqlserver bash 
